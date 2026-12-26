@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Grand Theft Blobfish soundtrack</title>
+<meta name="claude:search" content="A music player page with the soundtrack of the browser game Grand Theft Blobfish: the loading song and the hard rock songs of its car radio. Listeners play each song, rate it, write a comment and copy their feedback to send back. A sunset road with a red sports car on top, the songs listed below.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+:root{color-scheme:dark;--bg:#2a1226;--row:#3a1b33;--on:#56264a;--ink:#fff1e6;--soft:#e3bfc0;--sun:#ffb27d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",system-ui,sans-serif}
+header{position:relative;height:clamp(300px,46vw,560px);background:url(road.jpg) 62% 60%/cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(#2a122600 55%,var(--bg)),linear-gradient(90deg,#2a1226b0,#2a122600 55%)}
+header div{position:absolute;z-index:1;left:max(16px,calc(50vw - 480px));bottom:28px;width:min(56vw,400px)}
+header svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+header use {
+  fill: none;
+  stroke-linejoin: round;
+}
+.edge {
+  stroke: rgb(9 11 20 / 0.55);
+  stroke-width: 25;
+}
+.face {
+  stroke-width: 17;
+}
+.line {
+  stroke: rgb(92 28 58 / 0.5);
+  stroke-width: 1.8;
+}
+h1{margin:0;font-size:0}
+main{max-width:992px;margin:auto;padding:8px 16px 56px}main>p{max-width:62ch;margin:0 0 20px;color:var(--soft)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:14px 16px;background:var(--row);border-radius:10px}
+li.on{background:var(--on)}h2{margin:0;font-size:23px;line-height:1.15}li p{margin:2px 0 0;color:var(--soft)}li b{color:var(--sun);font-weight:600;white-space:nowrap}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;border-radius:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.go{width:56px;height:56px;border-radius:50%;background:var(--sun);color:#2a1226;padding:15px}.go svg{display:block;fill:currentColor}.bars,.playing .tri{display:none}.playing .bars{display:inline}
+.time{font-variant-numeric:tabular-nums;color:var(--soft)}
+.seek{display:none;order:1;grid-column:1/-1;width:100%;height:30px;margin:0;accent-color:var(--sun)}.on .seek{display:block}
+.say{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.say button{padding:0 14px;background:#ffffff17}.say button[aria-pressed=true]{background:var(--ink);color:#2a1226}
+.say input{flex:1 1 220px;min-height:44px;padding:0 12px;border:1px solid #ffffff40;border-radius:8px;background:#0000002e}.say input::placeholder{color:#d9b3b8}
+footer{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}#copy{padding:0 24px;min-height:52px;background:var(--sun);color:#2a1226;font-size:19px}
+#text{flex-basis:100%;min-height:150px;padding:12px;font:16px/1.5 system-ui;color:var(--ink);background:var(--row);border:1px solid #ffffff40;border-radius:8px}
+</style></head><body>
+<header><div><h1>Grand Theft Blobfish soundtrack</h1><svg viewBox="-6 -6 482 209" role="img" aria-label="Grand Theft Blobfish">
+            <defs>
+              <linearGradient id="dusk" gradientUnits="userSpaceOnUse" x1="0" y1="-8" x2="0" y2="108"><stop offset="0" stop-color="#fffaf2"/><stop offset=".42" stop-color="#ffd9c4"/><stop offset=".72" stop-color="#ff9e7d"/><stop offset="1" stop-color="#e8627c"/></linearGradient>
+              <g id="letters"><g transform="translate(0 3.9) scale(0.46)"><path transform="translate(8.5)" d="M40 30V18Q40 0 20 0Q0 0 0 18V82Q0 100 20 100Q40 100 40 82V54H19"/><path transform="translate(110)" d="M0 108.5V0H22Q40 0 40 18V34Q40 52 22 52H0M20 52Q40 52 40 72V108.5"/><path transform="translate(211.5)" d="M0 108.5V20Q0 0 20 0Q40 0 40 20V108.5M0 64H40"/><path transform="translate(313)" d="M0-8.5V108.5M40-8.5V108.5M4.5-8.5L35.5 108.5"/><path transform="translate(414.5)" d="M0 0H20Q40 0 40 20V80Q40 100 20 100H0Z"/><path transform="translate(587.2)" d="M-8.5 0H48.5M20 0V108.5"/><path transform="translate(688.7)" d="M0-8.5V108.5M40-8.5V108.5M0 48H40"/><path transform="translate(790.2)" d="M39 0H0V100H39M0 48H33"/><path transform="translate(882.2)" d="M39 0H0V108.5M0 48H33"/><path transform="translate(974.2)" d="M-8.5 0H48.5M20 0V108.5"/></g><g transform="translate(0 88.3)"><path transform="translate(8.5)" d="M0 48H25Q40 48 40 33V15Q40 0 25 0H0V100H26Q42 100 42 84V64Q42 48 26 48"/><path transform="translate(77.5)" d="M0-8.5V100H38"/><path transform="translate(134)" d="M0 20Q0 0 20 0Q40 0 40 20V80Q40 100 20 100Q0 100 0 80Z"/><path transform="translate(201)" d="M0 48H25Q40 48 40 33V15Q40 0 25 0H0V100H26Q42 100 42 84V64Q42 48 26 48"/><path transform="translate(270)" d="M39 0H0V108.5M0 48H33"/><path transform="translate(327.5)" d="M0-8.5V108.5"/><path transform="translate(354.5)" d="M40 28V19Q40 0 20 0Q0 0 0 19V28Q0 42 14 47L26 52Q40 57 40 71V81Q40 100 20 100Q0 100 0 81V72"/><path transform="translate(421.5)" d="M0-8.5V108.5M40-8.5V108.5M0 48H40"/></g></g>
+            </defs>
+            <use href="#letters" class="edge"/><use href="#letters" class="face" stroke="url(#dusk)"/><use href="#letters" class="line"/>
+          </svg></div></header>
+<main><p>All the music of the game so far. Play the songs, tap what you think, then copy your feedback at the bottom and send it back to whoever sent you this page.</p>
+<ol><li id="theme"><button class="go" aria-label="Play Anthem"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Anthem</h2><p>The loading song. Slow, proud guitars and no drums.</p></div><span class="time">1:39</span>
+<input class="seek" type="range" min="0" max="99" step="0.1" value="0" aria-label="Position in Anthem">
+<div class="say" role="group" aria-label="Your opinion of Anthem"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-theme" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Anthem"></div></li>
+<li id="power"><button class="go" aria-label="Play Power Up"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Power Up</h2><p>Swaggering hard rock with a cello out front.</p></div><span class="time">2:00</span>
+<input class="seek" type="range" min="0" max="120" step="0.1" value="0" aria-label="Position in Power Up">
+<div class="say" role="group" aria-label="Your opinion of Power Up"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-power" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Power Up"></div></li>
+<li id="redline"><button class="go" aria-label="Play Redline"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Redline</h2><p>The fast one, for the open road.</p></div><span class="time">1:30</span>
+<input class="seek" type="range" min="0" max="90" step="0.1" value="0" aria-label="Position in Redline">
+<div class="say" role="group" aria-label="Your opinion of Redline"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-redline" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Redline"></div></li>
+<li id="strut"><button class="go" aria-label="Play Big Strut"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Big Strut</h2><p>A dark, heavy strut. New version. <b>Not in the game yet</b></p></div><span class="time">1:44</span>
+<input class="seek" type="range" min="0" max="104" step="0.1" value="0" aria-label="Position in Big Strut">
+<div class="say" role="group" aria-label="Your opinion of Big Strut"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-strut" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Big Strut"></div></li>
+<li id="walk"><button class="go" aria-label="Play Iron Walk"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Iron Walk</h2><p>Bluesy and heavy, with a growling organ. <b>Not in the game yet</b></p></div><span class="time">2:05</span>
+<input class="seek" type="range" min="0" max="125" step="0.1" value="0" aria-label="Position in Iron Walk">
+<div class="say" role="group" aria-label="Your opinion of Iron Walk"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-walk" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Iron Walk"></div></li>
+<li id="cold"><button class="go" aria-label="Play Cold Start"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Cold Start</h2><p>One huge note, then a proud, heroic riff. <b>Not in the game yet</b></p></div><span class="time">1:57</span>
+<input class="seek" type="range" min="0" max="117" step="0.1" value="0" aria-label="Position in Cold Start">
+<div class="say" role="group" aria-label="Your opinion of Cold Start"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-cold" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Cold Start"></div></li>
+<li id="armour"><button class="go" aria-label="Play Walking Armour"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="tri" d="M7 4l14 8-14 8z"/><path class="bars" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="what"><h2>Walking Armour</h2><p>Slow, dark and menacing. <b>Not in the game yet</b></p></div><span class="time">1:51</span>
+<input class="seek" type="range" min="0" max="111" step="0.1" value="0" aria-label="Position in Walking Armour">
+<div class="say" role="group" aria-label="Your opinion of Walking Armour"><button aria-pressed="false">Love it</button><button aria-pressed="false">It’s OK</button><button aria-pressed="false">Not for me</button><input id="note-armour" type="text" maxlength="300" placeholder="What would you change?" aria-label="Comment on Walking Armour"></div></li></ol>
+<footer><button id="copy">Copy my feedback</button><span id="done" role="status"></span><textarea id="text" hidden readonly aria-label="Your feedback"></textarea></footer></main>
+<script>{
+const $ = (q, e = document) => e.querySelector(q), rows = [...document.querySelectorAll('li')], audio = new Audio(), KEY = 'gtb-soundtrack';
+const source = (id) => id + '.mp3';
+let now = null, mine = {};
+try { mine = JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch {}
+const clock = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const show = () => rows.forEach((r) => { const on = r === now; r.classList.toggle('on', on); r.classList.toggle('playing', on && !audio.paused); $('.go', r).setAttribute('aria-label', (on && !audio.paused ? 'Pause ' : 'Play ') + $('h2', r).textContent); if (!on) $('.time', r).textContent = clock($('.seek', r).max); });
+const play = (r) => { if (r === now && !audio.paused) return audio.pause(); if (r !== now) { now = r; audio.src = source(r.id); $('.seek', r).value = 0; } audio.play().catch(() => { $('#done').textContent = 'This song did not start. Try once more.'; }); show(); };
+for (const e of ['play', 'pause']) audio.addEventListener(e, show);
+audio.addEventListener('timeupdate', () => { if (!now) return; const s = $('.seek', now); s.value = audio.currentTime; $('.time', now).textContent = clock(audio.currentTime) + ' / ' + clock(s.max); });
+audio.addEventListener('ended', () => { const next = rows[rows.indexOf(now) + 1]; if (next) play(next); else show(); });
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(mine)); } catch {} };
+for (const r of rows) {
+  const say = [...r.querySelectorAll('.say button')], note = $('.say input', r), paint = () => say.forEach((b) => b.setAttribute('aria-pressed', b.textContent === mine[r.id]?.vote));
+  $('.go', r).onclick = () => play(r);
+  $('.seek', r).oninput = (e) => { audio.currentTime = +e.target.value; };
+  for (const b of say) b.onclick = () => { const m = mine[r.id] ??= {}; m.vote = m.vote === b.textContent ? '' : b.textContent; paint(); keep(); };
+  note.value = mine[r.id]?.note ?? ''; note.oninput = () => { (mine[r.id] ??= {}).note = note.value; keep(); }; paint();
+}
+$('#copy').onclick = async () => {
+  const lines = rows.filter((r) => mine[r.id]?.vote || mine[r.id]?.note?.trim()).map((r) => $('h2', r).textContent + ': ' + [mine[r.id].vote, mine[r.id].note?.trim()].filter(Boolean).join('. '));
+  if (!lines.length) { $('#done').textContent = 'Rate a song or write a comment first.'; return; }
+  const t = $('#text'); t.value = 'Grand Theft Blobfish soundtrack\n' + lines.join('\n'); t.hidden = false;
+  try { await navigator.clipboard.writeText(t.value); $('#done').textContent = 'Copied. Paste it into a message.'; } catch { t.select(); $('#done').textContent = document.execCommand('copy') ? 'Copied. Paste it into a message.' : 'Copy the text below and send it.'; }
+};
+}</script></body></html>
